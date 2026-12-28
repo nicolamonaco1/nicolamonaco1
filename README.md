@@ -10,19 +10,19 @@ I study Computer Engineering at the University of Brescia, focusing on software 
 
 Most of my recent work is in private repositories. Happy to share demos or walk through the architecture on request.
 
-**AI Algorithmic Trading Agent** *(private, thesis)*
+### AI Algorithmic Trading Agent *(private, thesis)*
 Multi-model trading assistant combining a ResNet18 CNN on candlestick charts, a tabular FCNN, and LSTM/GRU networks over 48 technical indicators, with an LLM decision layer, backtesting, and a web interface. Built with Python, PyTorch, and Flask.
 
-**Smart Power Guard** *(private)*
+### Smart Power Guard *(private)*
 Overvoltage and undervoltage line protection system built with an LM358 window comparator, 74HC74 hardware latches, and an ESP32 microcontroller exposing a Wi-Fi REST API to a TypeScript web console.
 
-**HCI Web Application** *(private)*
+### HCI Web Application *(private)*
 Web application built for the Human Computer Interaction course using Laravel (PHP 8.3), MongoDB, Tailwind CSS, and Vite, with authentication and PDF export.
 
-**[Chatbot Okum](https://github.com/nicolamonaco1/chatbot_okum-)** *(public)*
+### [Chatbot Okum](https://github.com/nicolamonaco1/chatbot_okum-) *(public)*
 Python Flask REST API for customer support and fragrance recommendations backed by a structured FAQ and product catalog.
 
-**[Programmazione Arnaldo Exam](https://github.com/nicolamonaco1/PgAr2024_Esame_NicolaMonaco)** *(public)*
+### [Programmazione Arnaldo Exam](https://github.com/nicolamonaco1/PgAr2024_Esame_NicolaMonaco) *(public)*
 Object-oriented Java card game developed at UniBS, with turn management, player roles, and a custom cipher module (`CifrarioBrixia`).
 
 ## Skills
@@ -35,9 +35,11 @@ Object-oriented Java card game developed at UniBS, with turn management, player 
 
 ## Education
 
-**MSc in Computer Engineering**, University of Brescia (2026 to present)
-**BSc in Computer Engineering**, University of Brescia (2023 to present)
-**Esabac Dual Diploma** (Italian Diploma and French Baccalauréat), Istituto Superiore Lunardi (2023)
+| Degree | Institution | Period |
+| :--- | :--- | :--- |
+| **MSc in Computer Engineering** | University of Brescia | 2026 to present |
+| **BSc in Computer Engineering** | University of Brescia | 2023 to present |
+| **Esabac Dual Diploma** (Italian Diploma & French Baccalauréat) | Istituto Superiore Lunardi | 2023 |
 
 ## Languages
 
