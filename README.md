@@ -10,6 +10,12 @@ I study Computer Engineering at the University of Brescia, focusing on software 
 
 Most of my recent work is in private repositories. Happy to share demos or walk through the architecture on request.
 
+### Progetto Oku *(private)*
+Multi-tenant SaaS monorepo for e-commerce SEO, GEO (`/llms.txt`, JSON-LD Entity Graph), and CRO optimization. Built with a clean domain core, PostgreSQL 16 (`pgvector` and Row-Level Security), Fastify API, Next.js App Router dashboard, a fail-open Cloudflare Worker edge layer, and a WooCommerce REST API v3 connector with diff preview and instant rollback.
+
+### Majellando *(private)*
+Cross-platform mobile and web operations app for an outdoor excursion business. Built with React Native (Expo), TypeScript, and Firebase/Firestore, supporting role-based access (admin, guides, staff), Excel booking imports, attendance and payment tracking, PDF reports, and offline persistence with automatic sync for guides in the field.
+
 ### AI Algorithmic Trading Agent *(private, thesis)*
 Multi-model trading assistant combining a ResNet18 CNN on candlestick charts, a tabular FCNN, and LSTM/GRU networks over 48 technical indicators, with an LLM decision layer, backtesting, and a web interface. Built with Python, PyTorch, and Flask.
 
@@ -29,8 +35,9 @@ Object-oriented Java card game developed at UniBS, with turn management, player 
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | Java, Python, C, PHP, TypeScript |
-| **Web & AI** | Flask, Laravel, PyTorch, HTML, CSS, WordPress |
+| **Languages** | TypeScript, Python, Java, C, PHP |
+| **Web, Mobile & Backend** | React Native, Expo, Next.js, Fastify, Flask, Laravel, HTML, CSS, WordPress |
+| **Data, Cloud & AI** | PostgreSQL, Firebase/Firestore, MongoDB, PyTorch, Docker, Cloudflare Workers |
 | **Systems & Hardware** | Linux, client/server OS, CLI, ESP32, PLC programming, Git |
 
 ## Education
