@@ -10,10 +10,10 @@ I study Computer Engineering at the University of Brescia, focusing on software 
 
 Most of my recent work is in private repositories. Happy to share demos or walk through the architecture on request.
 
-### Progetto Oku *(private)*
+### E-Commerce SEO & GEO Growth Platform *(private)*
 Multi-tenant SaaS monorepo for e-commerce SEO, GEO (`/llms.txt`, JSON-LD Entity Graph), and CRO optimization. Built with a clean domain core, PostgreSQL 16 (`pgvector` and Row-Level Security), Fastify API, Next.js App Router dashboard, a fail-open Cloudflare Worker edge layer, and a WooCommerce REST API v3 connector with diff preview and instant rollback.
 
-### Majellando *(private)*
+### Tour Operator Web App *(private)*
 Cross-platform mobile and web operations app for an outdoor excursion business. Built with React Native (Expo), TypeScript, and Firebase/Firestore, supporting role-based access (admin, guides, staff), Excel booking imports, attendance and payment tracking, PDF reports, and offline persistence with automatic sync for guides in the field.
 
 ### AI Algorithmic Trading Agent *(private, thesis)*
